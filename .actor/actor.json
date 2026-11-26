@@ -1,0 +1,22 @@
+{
+  "actorSpecification": 1,
+  "name": "binance-p2p-rate-tracker",
+  "title": "Binance P2P Rate Tracker",
+  "description": "Best buy/sell price, spread, depth and fill prices of the Binance P2P book for any fiat (BOB by default). Public data, no account, aggregates only.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": { "fields": ["timestamp", "asset", "fiat", "bestAsk", "bestBid", "spreadPct", "askDepth", "bidDepth"] },
+          "display": { "component": "table" }
+        }
+      }
+    }
+  }
+}

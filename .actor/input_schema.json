@@ -1,0 +1,13 @@
+{
+  "title": "Binance P2P Rate Tracker input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "fiats": { "title": "Fiat currencies", "type": "array", "editor": "stringList", "description": "One snapshot per fiat, e.g. BOB, ARS, VES, PEN.", "prefill": ["BOB"], "default": ["BOB"] },
+    "asset": { "title": "Crypto asset", "type": "string", "editor": "textfield", "description": "Usually USDT.", "default": "USDT" },
+    "rows": { "title": "Ads per side", "type": "integer", "description": "How many ads of each side to read (max 20).", "minimum": 1, "maximum": 20, "default": 20 },
+    "merchantsOnly": { "title": "Verified merchants only", "type": "boolean", "description": "Only ads from Binance-verified merchants.", "default": true },
+    "payTypes": { "title": "Payment methods", "type": "array", "editor": "stringList", "description": "Filter by payment method identifiers (empty = all).", "default": [] },
+    "fillAmounts": { "title": "Fill amounts", "type": "array", "editor": "json", "description": "Amounts of the asset to compute a volume-weighted fill price for.", "default": [100, 500, 1000] }
+  }
+}

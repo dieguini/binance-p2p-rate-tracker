@@ -1,0 +1,16 @@
+{
+  "name": "binance-p2p-rate-tracker",
+  "version": "1.0.0",
+  "description": "Apify Actor: aggregate snapshot of the Binance P2P book for any fiat (BOB by default).",
+  "type": "module",
+  "main": "src/main.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  },
+  "license": "MIT"
+}
