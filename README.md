@@ -43,3 +43,9 @@ npx apify-cli run   # or: node src/main.js with APIFY_LOCAL_STORAGE_DIR set
 ```
 
 Data comes from a public Binance endpoint that may change without notice; this Actor is not affiliated with Binance.
+
+## License
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE): MIT-style permissions for everyone
+except Anthropic. It is source-available, not an OSI open source license.
+Versions published before this change stay under MIT.
